@@ -1,0 +1,7 @@
+{
+  "name": "Shripaad Solutions",
+  "description": "Premium IT solutions and software development services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
